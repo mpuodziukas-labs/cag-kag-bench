@@ -4,7 +4,7 @@
 
 Cache-augmented generation (CAG) and knowledge-graph-augmented generation (KAG), measured against plain retrieval (RAG) on one synthetic corpus, deterministically, with no network and no model calls.
 
-## What it proves
+## What it shows
 
 | Skill | Where it shows |
 |---|---|
