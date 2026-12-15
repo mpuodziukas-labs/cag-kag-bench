@@ -15,6 +15,12 @@ Cache-augmented generation (CAG) and knowledge-graph-augmented generation (KAG),
 | Caching and latency | hit rate and per-query wall time, with a test that a stale entry is never served |
 | Evaluation hygiene | seeded dev/test split, tuning on dev only, Wilson 95% intervals, mutation-proven checks |
 
+## Quickstart
+
+```sh
+make test
+```
+
 ## 60-second run
 
 ```

@@ -14,3 +14,6 @@ regen:
 	PYTHONDONTWRITEBYTECODE=1 $(PY) gen_corpus.py
 	PYTHONDONTWRITEBYTECODE=1 $(PY) bench.py run > /dev/null
 	PYTHONDONTWRITEBYTECODE=1 $(PY) bench.py readme --readme README.md --results results/RESULTS.md
+
+.PHONY: selftest
+selftest: mutants  ## planted-bug run: every planted bug must be caught
