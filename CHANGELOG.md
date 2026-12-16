@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-12-16 fix: results generator writes the plain README wording
 - 2026-12-15 docs: quickstart and selftest entry point
 - 2026-12-14 build: ship-standard targets and spec
 - 2026-12-14 docs: plain wording in README

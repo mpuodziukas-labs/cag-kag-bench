@@ -131,22 +131,22 @@ def render(res):
         "### Test-split results",
         "",
         f"Corpus: {cfg['n_docs']} docs. Questions: {cfg['n_dev']} dev, {cfg['n_test']} test (seeded 50/50 split). "
-        f"Only the {cfg['n_test']} test questions are reported. "
-        f"RAG parameters were tuned on dev only: top_k={tu['best']['top_k']}, k1={tu['best']['k1']}, b={tu['best']['b']} "
+        f"The report covers only the {cfg['n_test']} test questions. "
+        f"The RAG parameters come from tuning on dev only: top_k={tu['best']['top_k']}, k1={tu['best']['k1']}, b={tu['best']['b']} "
         f"(dev exact match {tu['dev_em']['k']}/{tu['dev_em']['n']}).",
         "",
         "Exact match, with Wilson 95% intervals in brackets:",
         "",
         *rows,
         "",
-        "Evidence: supporting-doc recall is the share of gold supporting docs the method surfaced to its answerer "
-        "(RAG: retrieved docs; CAG: docs packed into the context; KAG: docs behind the edges it walked).",
+        "Evidence: supporting-doc recall is the share of gold supporting docs the method surfaced to its answerer. "
+        "For RAG these are retrieved docs. For CAG they are docs packed into the context. For KAG they are docs behind the edges it walked.",
         "",
         *ev,
         "",
         f"CAG context budget {cfg['context_budget_tokens']} whitespace tokens, {cfg['cag_docs_packed']} of {cfg['n_docs']} docs packed. "
         f"Answer cache hit rate: cold pass {c['cold_hit_rate']:.4f}, warm pass {c['warm_hit_rate']:.4f}, "
-        f"overall {c['overall_hit_rate']:.4f}. Per-query wall time is printed by bench.py and not stored, because it is not deterministic.",
+        f"overall {c['overall_hit_rate']:.4f}. bench.py prints per-query wall time and does not store it, because it is not deterministic.",
         "",
         "What the numbers say:",
         "",
